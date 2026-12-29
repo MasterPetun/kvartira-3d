@@ -18,15 +18,15 @@ details{position:relative}#rooms{position:absolute;bottom:54px;left:-6px;padding
 .t{display:flex;align-items:center;gap:10px;padding:0 12px;color:var(--dim)}input[type=range]{-webkit-appearance:none;appearance:none;width:104px;height:24px;background:none;cursor:pointer;margin:0}input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,#cfe0ea,#d9a868 60%,#33405e)}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--ink);margin-top:-7px}input[type=range]::-moz-range-track{height:2px;background:#d9a868}input[type=range]::-moz-range-thumb{width:16px;height:16px;border:0;border-radius:50%;background:var(--ink)}
 .s{width:1px;height:22px;background:var(--line);margin:0 4px}
 #hint{position:fixed;right:20px;top:20px;color:var(--ink);text-shadow:0 1px 8px rgba(0,0,0,.7);font-size:13px;text-align:right;pointer-events:none;opacity:0;transition:opacity .8s}.ready #hint{opacity:.92;animation:h 1s 14s forwards}@keyframes h{to{opacity:0}}
-#tip{position:fixed;left:20px;top:20px;font-size:15px;color:#2a2521;pointer-events:none}#joy{display:none;position:fixed;left:22px;bottom:calc(92px + env(safe-area-inset-bottom));width:104px;height:104px;border-radius:50%;touch-action:none;place-content:center}#joy i{width:44px;height:44px;border-radius:50%;background:rgba(244,239,231,.75)}
-@media(pointer:coarse){#joy{display:grid}[data-mode=doll] #joy,[data-mode=plan] #tip{position:fixed;left:20px;top:20px;font-size:15px;color:#2a2521;pointer-events:none}#joy{display:none}#hint{display:none}}
+#tip{position:fixed;left:20px;top:20px;font-size:15px;color:var(--ink);text-shadow:0 1px 8px rgba(0,0,0,.75);pointer-events:none}#joy{display:none;position:fixed;left:22px;bottom:calc(92px + env(safe-area-inset-bottom));width:104px;height:104px;border-radius:50%;touch-action:none;place-content:center}#joy i{width:44px;height:44px;border-radius:50%;background:rgba(244,239,231,.75)}
+@media(pointer:coarse){#joy{display:grid}[data-mode=doll] #joy,[data-mode=plan] #joy{display:none}#hint{display:none}}
 @media(max-width:760px){[data-a=tour]{display:none}#dock{overflow:visible;gap:0;padding:4px}#dock button,#dock summary{padding:0 9px;font-size:13px}.t{padding:0 6px}.t span,.s{display:none}input[type=range]{width:58px}}
 .clean #dock,.clean #where,.clean #hint{display:none}@media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
 </style></head><body data-mode="walk"><canvas id="c" aria-label="Трёхмерная квартира"></canvas><div id="fade"></div>
 <div id="where"></div><div id="hint">Клик по полу — подойти. Потянуть — осмотреться.<br>WASD — ходить, Shift — быстрее, колесо — приблизить.</div>
-<div id="tip" hidden>Кликните по комнате, чтобы войти</div>
+<div id="tip" hidden>Нажмите на комнату, чтобы войти</div>
 <div id="joy" class="p"><i></i></div>
 <nav id="dock" class="p"><details id="menu"><summary>Комнаты</summary><div id="rooms" class="p"></div></details><button data-a="tour">Экскурсия</button><div class="s"></div>
 <label class="t"><span>День</span><input id="tod" type="range" min="0" max="1" step="0.01" value="0" aria-label="Время суток: день — вечер"><span>Вечер</span></label><button data-a="curt">Шторы</button><div class="s"></div><button data-a="doll">Макет</button><button data-a="plan">План</button></nav>
 <div id="load"><h1>Прогулка по квартире</h1><p id="msg">Расставляем мебель и включаем свет. За окном — настоящий вид с фотографий от 26 декабря.</p><div id="bar"><i></i></div></div>
-<script type="module" src="app.js?v=2"></script></body></html>
+<script type="module" src="app.js?v=3"></script></body></html>
